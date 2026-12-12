@@ -13358,31 +13358,6 @@
           ]
         }
       },
-      "openai/gpt-5": {
-        "id": "openai/gpt-5",
-        "name": "GPT-5",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 1.25,
-          "output": 10,
-          "cache_read": 0.125
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "openai/gpt-5-1": {
         "id": "openai/gpt-5-1",
         "name": "GPT-5.1",
@@ -13479,80 +13454,6 @@
             "text",
             "image",
             "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/gpt-5-mini": {
-        "id": "openai/gpt-5-mini",
-        "name": "GPT-5 Mini",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.25,
-          "output": 2,
-          "cache_read": 0.025
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/gpt-5-nano": {
-        "id": "openai/gpt-5-nano",
-        "name": "GPT-5 Nano",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.05,
-          "output": 0.4,
-          "cache_read": 0.005
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/gpt-5-pro": {
-        "id": "openai/gpt-5-pro",
-        "name": "GPT-5 Pro",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 272000
-        },
-        "cost": {
-          "input": 15.87,
-          "output": 126.96
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
           ],
           "output": [
             "text"
@@ -36121,7 +36022,7 @@
         "name": "Muse Spark Open",
         "limit": {
           "context": 1048576,
-          "output": 1048576
+          "output": 131072
         },
         "cost": {
           "input": 1.25,
@@ -36146,7 +36047,7 @@
         "name": "Kimi K3",
         "limit": {
           "context": 1048576,
-          "output": 262144
+          "output": 131072
         },
         "cost": {
           "input": 3,
@@ -36171,7 +36072,7 @@
         "name": "Kimi K3.1 Pro",
         "limit": {
           "context": 1048576,
-          "output": 1048576
+          "output": 131072
         },
         "cost": {
           "input": 2,
@@ -36291,7 +36192,7 @@
         "name": "GLM 5.2",
         "limit": {
           "context": 1048576,
-          "output": 262144
+          "output": 131072
         },
         "cost": {
           "input": 1.4,
@@ -36340,7 +36241,7 @@
         "name": "GLM 5.3",
         "limit": {
           "context": 1048576,
-          "output": 262144
+          "output": 131072
         },
         "cost": {
           "input": 1.4,
@@ -36364,7 +36265,7 @@
         "name": "GLM 5.3 Fast",
         "limit": {
           "context": 1048576,
-          "output": 262144
+          "output": 131072
         },
         "cost": {
           "input": 2.1,
@@ -36413,7 +36314,7 @@
         "name": "GLM 5.4",
         "limit": {
           "context": 1048576,
-          "output": 262144
+          "output": 131072
         },
         "cost": {
           "input": 1.4,
@@ -47164,6 +47065,56 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy4": {
+        "id": "tencent/hy4",
+        "name": "Hy4",
+        "limit": {
+          "context": 1024000,
+          "input": 983040,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.834,
+          "output": 2.501,
+          "cache_read": 0.042
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy4-flash": {
+        "id": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "limit": {
+          "context": 1024000,
+          "input": 983040,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.07,
+          "output": 0.281,
+          "cache_read": 0.003
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -58327,6 +58278,30 @@
           ]
         }
       },
+      "databricks-deepseek-v4-1-flash-1017-fast": {
+        "id": "databricks-deepseek-v4-1-flash-1017-fast",
+        "name": "DeepSeek V4.1 Flash 1017 Fast",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.6,
+          "output": 2.4,
+          "cache_read": 0.014
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "databricks-gemini-3-1-flash-lite": {
         "id": "databricks-gemini-3-1-flash-lite",
         "name": "Gemini 3.1 Flash Lite",
@@ -58628,6 +58603,30 @@
           "input": 0.15,
           "output": 0.5,
           "cache_read": 0.03
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "databricks-glm-5-4": {
+        "id": "databricks-glm-5-4",
+        "name": "GLM-5.4",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.26
         },
         "tool_call": true,
         "reasoning": true,
@@ -59185,6 +59184,30 @@
           "input": 2,
           "output": 10,
           "cache_read": 0.2
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "databricks-kimi-k3-1-pro-fast": {
+        "id": "databricks-kimi-k3-1-pro-fast",
+        "name": "Kimi K3.1 Pro Fast",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "cost": {
+          "input": 4,
+          "output": 20,
+          "cache_read": 0.4
         },
         "tool_call": true,
         "reasoning": true,
@@ -60352,52 +60375,6 @@
           ]
         }
       },
-      "Sao10K/L3-8B-Lunaris-v1-Turbo": {
-        "id": "Sao10K/L3-8B-Lunaris-v1-Turbo",
-        "name": "Llama 3 8B Lunaris",
-        "limit": {
-          "context": 8192,
-          "output": 7372
-        },
-        "cost": {
-          "input": 0.04,
-          "output": 0.05
-        },
-        "status": "deprecated",
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "Sao10K/L3.1-70B-Euryale-v2.2": {
-        "id": "Sao10K/L3.1-70B-Euryale-v2.2",
-        "name": "Llama 3.1 Euryale 70B v2.2",
-        "limit": {
-          "context": 131072,
-          "output": 16384
-        },
-        "cost": {
-          "input": 0.85,
-          "output": 0.85
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "XiaomiMiMo/MiMo-V2.6-Flash": {
         "id": "XiaomiMiMo/MiMo-V2.6-Flash",
         "name": "MiMo-V2.6-Flash",
@@ -60889,30 +60866,6 @@
             "text",
             "image",
             "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "ibm-granite/granite-4.2-8b": {
-        "id": "ibm-granite/granite-4.2-8b",
-        "name": "Granite 4.2 8B",
-        "limit": {
-          "context": 131072,
-          "output": 117964
-        },
-        "cost": {
-          "input": 0.06,
-          "output": 0.25,
-          "cache_read": 0.015
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
           ],
           "output": [
             "text"
@@ -68471,6 +68424,31 @@
           ]
         }
       },
+      "gpt-6-luna-healthcare": {
+        "id": "gpt-6-luna-healthcare",
+        "name": "GPT-6 Luna Healthcare",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.5,
+          "cache_read": 0.01,
+          "cache_write": 0.125
+        },
+        "tool_call": false,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gpt-6-sol": {
         "id": "gpt-6-sol",
         "name": "GPT-6 Sol",
@@ -68571,6 +68549,31 @@
             "text",
             "image",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-terra-healthcare": {
+        "id": "gpt-6.1-terra-healthcare",
+        "name": "GPT-6.1 Terra Healthcare",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 1,
+          "output": 5,
+          "cache_read": 0.05,
+          "cache_write": 1.25
+        },
+        "tool_call": false,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -68705,6 +68708,31 @@
             "image",
             "pdf",
             "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.3-astra-healthcare": {
+        "id": "gpt-6.3-astra-healthcare",
+        "name": "GPT-6.3 Astra Healthcare",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": false,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -69685,7 +69713,7 @@
         "name": "Magistral Medium (latest)",
         "limit": {
           "context": 262144,
-          "output": 16384
+          "output": 262144
         },
         "cost": {
           "input": 1.5,
@@ -69829,9 +69857,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.135,
-          "output": 0.54,
-          "cache_read": 0.015
+          "input": 0.075,
+          "output": 0.3,
+          "cache_read": 0.0075
         },
         "tool_call": true,
         "reasoning": true,
@@ -70078,7 +70106,7 @@
           "cache_read": 0.07
         },
         "tool_call": true,
-        "reasoning": false,
+        "reasoning": true,
         "modalities": {
           "input": [
             "text",
@@ -91213,9 +91241,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.8,
-          "output": 2.4,
-          "cache_read": 0.03
+          "input": 0.78,
+          "output": 2.34,
+          "cache_read": 0.025038
         },
         "tool_call": true,
         "reasoning": true,
@@ -91421,9 +91449,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.05,
-          "output": 0.12,
-          "cache_read": 0.04
+          "input": 0.12,
+          "output": 0.5,
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -91949,9 +91977,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.45,
-          "output": 3.2,
-          "cache_read": 0.1
+          "input": 0.32,
+          "output": 3.2
         },
         "tool_call": true,
         "reasoning": true,
@@ -92184,9 +92211,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.14,
-          "output": 0.28,
-          "cache_read": 0.0028
+          "input": 0.3,
+          "output": 0.27,
+          "cache_read": 0.04
         },
         "tool_call": true,
         "reasoning": true,
@@ -93603,8 +93630,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.0069,
-          "output": 2.61
+          "input": 0.5625,
+          "output": 1.8,
+          "cache_read": 0.105
         },
         "tool_call": true,
         "reasoning": true,
@@ -106078,12 +106106,12 @@
         "name": "DeepSeek V4.1 Flash",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "cost": {
-          "input": 0.05,
-          "output": 0.48,
-          "cache_read": 0.018
+          "input": 0.14,
+          "output": 0.42,
+          "cache_read": 0.0042
         },
         "tool_call": true,
         "reasoning": true,
@@ -108530,9 +108558,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.1875,
-          "output": 0.75,
-          "cache_read": 0.01875
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.015
         },
         "tool_call": true,
         "reasoning": true,
@@ -112681,9 +112709,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.0425,
-          "output": 0.0625,
-          "cache_read": 0.03825
+          "input": 0.039,
+          "output": 0.058,
+          "cache_read": 0.035
         },
         "status": "deprecated",
         "tool_call": true,
@@ -112884,9 +112912,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.045,
-          "output": 0.335,
-          "cache_read": 0.04
+          "input": 0.05,
+          "output": 0.7,
+          "cache_read": 0.025
         },
         "tool_call": true,
         "reasoning": true,
@@ -123918,7 +123946,7 @@
           "output": 2.1
         },
         "tool_call": true,
-        "reasoning": false,
+        "reasoning": true,
         "modalities": {
           "input": [
             "text",
@@ -144503,8 +144531,8 @@
         "id": "mistral/magistral-medium-latest",
         "name": "Magistral Medium (latest)",
         "limit": {
-          "context": 128000,
-          "output": 16384
+          "context": 262144,
+          "output": 262144
         },
         "cost": {
           "input": 2,
@@ -144514,7 +144542,9 @@
         "reasoning": true,
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image",
+            "pdf"
           ],
           "output": [
             "text"
@@ -144549,7 +144579,7 @@
         "id": "mistral/mistral-large-latest",
         "name": "Mistral Large (latest)",
         "limit": {
-          "context": 262144,
+          "context": 1048576,
           "output": 262144
         },
         "cost": {
@@ -144557,7 +144587,7 @@
           "output": 1.5
         },
         "tool_call": true,
-        "reasoning": false,
+        "reasoning": true,
         "modalities": {
           "input": [
             "text",
@@ -159688,8 +159718,8 @@
         "id": "inclusionai/ling-3.2-flash",
         "name": "Ling 3.2 Flash",
         "limit": {
-          "context": 1048576,
-          "input": 1048576,
+          "context": 262144,
+          "input": 262144,
           "output": 262144
         },
         "cost": {
@@ -177096,10 +177126,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.13,
-          "output": 0.65,
-          "cache_read": 0.013,
-          "cache_write": 0.1625
+          "input": 0.117,
+          "output": 0.585,
+          "cache_read": 0.0117,
+          "cache_write": 0.14625
         },
         "tool_call": true,
         "reasoning": true,
@@ -177197,9 +177227,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.975,
-          "output": 4.875,
-          "cache_read": 0.0975
+          "input": 0.8775,
+          "output": 4.3875,
+          "cache_read": 0.08775
         },
         "tool_call": true,
         "reasoning": true,
@@ -177224,8 +177254,8 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.767,
-          "output": 1.027
+          "input": 0.117,
+          "output": 0.3744
         },
         "tool_call": true,
         "reasoning": false,
@@ -177248,7 +177278,7 @@
         "cost": {
           "input": 0.1755,
           "output": 0.702,
-          "cache_read": 0.052
+          "cache_read": 0.039
         },
         "tool_call": true,
         "reasoning": true,
@@ -177294,9 +177324,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 6.5,
-          "output": 39,
-          "cache_read": 0.65
+          "input": 5.85,
+          "output": 35.1,
+          "cache_read": 0.585
         },
         "tool_call": true,
         "reasoning": true,
@@ -177346,8 +177376,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.39,
-          "output": 1.3
+          "input": 0.351,
+          "output": 1.17
         },
         "tool_call": true,
         "reasoning": false,
@@ -177368,9 +177398,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.26,
-          "output": 1.95,
-          "cache_read": 0.0572
+          "input": 0.1755,
+          "output": 0.819,
+          "cache_read": 0.0468
         },
         "tool_call": true,
         "reasoning": true,
@@ -177393,9 +177423,9 @@
           "output": 500000
         },
         "cost": {
-          "input": 2.6,
-          "output": 7.8,
-          "cache_read": 0.65
+          "input": 2.34,
+          "output": 7.02,
+          "cache_read": 0.585
         },
         "tool_call": true,
         "reasoning": true,
@@ -188486,9 +188516,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.765,
-          "output": 2.385,
-          "cache_read": 0.025628
+          "input": 0.6375,
+          "output": 1.9875,
+          "cache_read": 0.021356
         },
         "tool_call": true,
         "reasoning": true,
@@ -189831,12 +189861,12 @@
         "name": "DeepSeek V4.1 Flash",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "cost": {
-          "input": 0.05,
-          "output": 0.48,
-          "cache_read": 0.018
+          "input": 0.14,
+          "output": 0.42,
+          "cache_read": 0.0042
         },
         "tool_call": true,
         "reasoning": true,
@@ -192502,9 +192532,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.192,
-          "output": 15.9,
-          "cache_read": 0.182
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -195505,9 +195535,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.116,
-          "output": 0.869,
-          "cache_read": 0.104
+          "input": 0.12,
+          "output": 0.9,
+          "cache_read": 0.108
         },
         "tool_call": true,
         "reasoning": true,
@@ -225968,9 +225998,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.2163,
-          "output": 0.8652,
-          "cache_read": 0.004326
+          "input": 0.1986561,
+          "output": 0.7946244,
+          "cache_read": 0.003973122
         },
         "tool_call": true,
         "reasoning": true,
@@ -269276,106 +269306,6 @@
       "overlay"
     ],
     "models": {
-      "glm-4.7": {
-        "id": "glm-4.7",
-        "name": "GLM-4.7",
-        "limit": {
-          "context": 202752,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cache_read": 0,
-          "cache_write": 0
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "glm-5-turbo": {
-        "id": "glm-5-turbo",
-        "name": "GLM-5-Turbo",
-        "limit": {
-          "context": 202752,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cache_read": 0,
-          "cache_write": 0
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "glm-5.2": {
-        "id": "glm-5.2",
-        "name": "GLM-5.2",
-        "limit": {
-          "context": 1000000,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cache_read": 0,
-          "cache_write": 0
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "glm-5.2-highspeed": {
-        "id": "glm-5.2-highspeed",
-        "name": "GLM-5.2 Highspeed",
-        "limit": {
-          "context": 1000000,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cache_read": 0,
-          "cache_write": 0
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "glm-5.3": {
         "id": "glm-5.3",
         "name": "GLM-5.3",
@@ -269421,31 +269351,6 @@
             "image",
             "video",
             "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "glm-5.3-highspeed": {
-        "id": "glm-5.3-highspeed",
-        "name": "GLM-5.3 Highspeed",
-        "limit": {
-          "context": 1000000,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cache_read": 0,
-          "cache_write": 0
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
           ],
           "output": [
             "text"
