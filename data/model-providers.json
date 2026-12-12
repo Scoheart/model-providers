@@ -15473,6 +15473,114 @@
       "overlay"
     ],
     "models": {
+      "alibaba/qwen3.8-flash": {
+        "id": "alibaba/qwen3.8-flash",
+        "name": "Qwen3.8 Flash",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.47,
+          "cache_read": 0.016,
+          "cache_write": 0.2
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alibaba/qwen3.8-max": {
+        "id": "alibaba/qwen3.8-max",
+        "name": "Qwen3.8 Max",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "cost": {
+          "input": 2,
+          "output": 6,
+          "cache_read": 0.25,
+          "cache_write": 2.5
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alibaba/qwen4-35b-a3b": {
+        "id": "alibaba/qwen4-35b-a3b",
+        "name": "Qwen4 35B-A3B",
+        "limit": {
+          "context": 1000000,
+          "input": 991808,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0.36,
+          "cache_read": 0.003,
+          "cache_write": 0.075
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alibaba/qwen4-max": {
+        "id": "alibaba/qwen4-max",
+        "name": "Qwen4 Max",
+        "limit": {
+          "context": 1000000,
+          "input": 991808,
+          "output": 262144
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 4.5,
+          "cache_read": 0.075,
+          "cache_write": 1.875
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "anthropic/claude-fable-5-1": {
         "id": "anthropic/claude-fable-5-1",
         "name": "Claude Fable 5.1",
@@ -15571,6 +15679,55 @@
             "text",
             "image",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-flash": {
+        "id": "deepseek/deepseek-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "reasoning": 0.6,
+          "cache_read": 0.003
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.66,
+          "output": 1.98,
+          "reasoning": 1.98,
+          "cache_read": 0.022
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -23348,6 +23505,32 @@
           ]
         }
       },
+      "global.openai.gpt-6.3-astra": {
+        "id": "global.openai.gpt-6.3-astra",
+        "name": "GPT-6.3 Astra (Global)",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "global.xai.grok-4.6": {
         "id": "global.xai.grok-4.6",
         "name": "Grok 4.6 (Global)",
@@ -24856,6 +25039,32 @@
           ]
         }
       },
+      "openai.gpt-6.3-astra": {
+        "id": "openai.gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8.8,
+          "output": 44,
+          "cache_read": 0.44,
+          "cache_write": 11
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "openai.gpt-oss-120b": {
         "id": "openai.gpt-oss-120b",
         "name": "gpt-oss-120b",
@@ -26258,6 +26467,32 @@
           ]
         }
       },
+      "us.openai.gpt-6.3-astra": {
+        "id": "us.openai.gpt-6.3-astra",
+        "name": "GPT-6.3 Astra (US)",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8.8,
+          "output": 44,
+          "cache_read": 0.44,
+          "cache_write": 11
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "us.writer.palmyra-x4-v1:0": {
         "id": "us.writer.palmyra-x4-v1:0",
         "name": "Palmyra X4 (US)",
@@ -26988,6 +27223,31 @@
         "limit": {
           "context": 262144,
           "output": 32768
+        },
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Hy4-flash": {
+        "id": "Hy4-flash",
+        "name": "Hy4 flash",
+        "limit": {
+          "context": 1048320,
+          "input": 983040,
+          "output": 65536
         },
         "cost": {
           "input": 0,
@@ -39872,7 +40132,7 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.034,
+          "input": 0.06,
           "output": 1.25,
           "cache_read": 0.01632
         },
@@ -43301,6 +43561,34 @@
           ]
         }
       },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "openai/o3": {
         "id": "openai/o3",
         "name": "o3",
@@ -43749,6 +44037,29 @@
           "output": 0
         },
         "type": "decision",
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "@cf/cloudflare/clef-2": {
+        "id": "@cf/cloudflare/clef-2",
+        "name": "Clef 2",
+        "limit": {
+          "context": 65536,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.24,
+          "output": 0
+        },
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -49195,6 +49506,33 @@
           "output": 10,
           "cache_read": 0.1,
           "cache_write": 2.5
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
         },
         "tool_call": true,
         "reasoning": true,
@@ -58303,32 +58641,6 @@
           ]
         }
       },
-      "databricks-gpt-5": {
-        "id": "databricks-gpt-5",
-        "name": "GPT-5",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 1.25,
-          "output": 10,
-          "cache_read": 0.125
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "databricks-gpt-5-1": {
         "id": "databricks-gpt-5-1",
         "name": "GPT-5.1",
@@ -58607,58 +58919,6 @@
             "text",
             "image",
             "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "databricks-gpt-5-mini": {
-        "id": "databricks-gpt-5-mini",
-        "name": "GPT-5 Mini",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.25,
-          "output": 2,
-          "cache_read": 0.025
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "databricks-gpt-5-nano": {
-        "id": "databricks-gpt-5-nano",
-        "name": "GPT-5 Nano",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.05,
-          "output": 0.4,
-          "cache_read": 0.005
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
           ],
           "output": [
             "text"
@@ -60746,6 +61006,7 @@
           "output": 0.36,
           "cache_read": 0.024
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -63396,6 +63657,31 @@
           "input": 2,
           "output": 10,
           "cache_read": 0.1
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai-gpt-6.3-astra": {
+        "id": "openai-gpt-6.3-astra",
+        "name": "OpenAI GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4
         },
         "tool_call": true,
         "reasoning": true,
@@ -67535,8 +67821,7 @@
         "id": "gpt-5",
         "name": "GPT-5",
         "limit": {
-          "context": 400000,
-          "input": 272000,
+          "context": 272000,
           "output": 128000
         },
         "cost": {
@@ -67562,8 +67847,7 @@
         "id": "gpt-5-mini",
         "name": "GPT-5 Mini",
         "limit": {
-          "context": 400000,
-          "input": 272000,
+          "context": 272000,
           "output": 128000
         },
         "cost": {
@@ -67589,8 +67873,7 @@
         "id": "gpt-5-nano",
         "name": "GPT-5 Nano",
         "limit": {
-          "context": 400000,
-          "input": 272000,
+          "context": 272000,
           "output": 128000
         },
         "cost": {
@@ -67616,8 +67899,7 @@
         "id": "gpt-5-pro",
         "name": "GPT-5 Pro",
         "limit": {
-          "context": 400000,
-          "input": 272000,
+          "context": 272000,
           "output": 272000
         },
         "cost": {
@@ -68401,6 +68683,34 @@
           ]
         }
       },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gpt-oss-120b": {
         "id": "gpt-oss-120b",
         "name": "GPT OSS 120B",
@@ -68979,8 +69289,8 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.6513,
-          "output": 3.256502
+          "input": 0.6492,
+          "output": 3.246001
         },
         "tool_call": true,
         "reasoning": true,
@@ -69618,8 +69928,8 @@
           "output": 100000
         },
         "cost": {
-          "input": 0.32565,
-          "output": 0.4342
+          "input": 0.3246,
+          "output": 0.4328
         },
         "tool_call": true,
         "reasoning": false,
@@ -70310,55 +70620,6 @@
           ]
         }
       },
-      "o3": {
-        "id": "o3",
-        "name": "o3",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 2,
-          "output": 8,
-          "cache_read": 0.5
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "o3-pro": {
-        "id": "o3-pro",
-        "name": "o3-pro",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 20,
-          "output": 80
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "pdf",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "palmyra-vision-7b": {
         "id": "palmyra-vision-7b",
         "name": "Palmyra Vision 7B",
@@ -70682,8 +70943,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.162825,
-          "output": 0.8684
+          "input": 0.1623,
+          "output": 0.8656
         },
         "tool_call": true,
         "reasoning": false,
@@ -73887,7 +74148,8 @@
         "reasoning": true,
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -81152,6 +81414,33 @@
           "output": 10,
           "cache_read": 0.1,
           "cache_write": 2.5
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
         },
         "tool_call": true,
         "reasoning": true,
@@ -90925,7 +91214,7 @@
         },
         "cost": {
           "input": 0.8,
-          "output": 2.5,
+          "output": 2.4,
           "cache_read": 0.03
         },
         "tool_call": true,
@@ -91132,9 +91421,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cache_read": 0.02
+          "input": 0.05,
+          "output": 0.12,
+          "cache_read": 0.04
         },
         "tool_call": true,
         "reasoning": true,
@@ -91636,9 +91925,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.083,
-          "output": 0.122,
-          "cache_read": 0.075
+          "input": 0.085,
+          "output": 0.125,
+          "cache_read": 0.0765
         },
         "tool_call": true,
         "reasoning": true,
@@ -91660,8 +91949,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.32,
-          "output": 3.2
+          "input": 0.45,
+          "output": 3.2,
+          "cache_read": 0.1
         },
         "tool_call": true,
         "reasoning": true,
@@ -91894,9 +92184,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.3,
-          "output": 0.27,
-          "cache_read": 0.02
+          "input": 0.14,
+          "output": 0.28,
+          "cache_read": 0.0028
         },
         "tool_call": true,
         "reasoning": true,
@@ -92126,8 +92416,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.79613,
-          "output": 1.5581,
+          "input": 0.89,
+          "output": 1.5069,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -92196,9 +92486,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.026,
-          "output": 0.26,
-          "cache_read": 0.0013
+          "input": 0.08,
+          "output": 0.1,
+          "cache_read": 0.006
         },
         "tool_call": true,
         "reasoning": true,
@@ -92334,9 +92624,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.06164,
-          "output": 0.2668,
-          "cache_read": 0.03588
+          "input": 0.0675,
+          "output": 0.2025,
+          "cache_read": 0.03375
         },
         "tool_call": true,
         "reasoning": true,
@@ -93313,9 +93603,8 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.5625,
-          "output": 1.8,
-          "cache_read": 0.105
+          "input": 0.0069,
+          "output": 2.61
         },
         "tool_call": true,
         "reasoning": true,
@@ -96219,8 +96508,8 @@
           "output": 262144
         },
         "cost": {
-          "input": 1.083,
-          "output": 4.8,
+          "input": 0.9975,
+          "output": 4.2,
           "cache_read": 0.16,
           "cache_write": 0
         },
@@ -96269,8 +96558,8 @@
           "output": 1048576
         },
         "cost": {
-          "input": 1,
-          "output": 2.6,
+          "input": 0.8,
+          "output": 2.47,
           "cache_read": 0.0903,
           "cache_write": 0
         },
@@ -96293,9 +96582,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.15,
+          "input": 0.12,
           "output": 0.5,
-          "cache_read": 0.045,
+          "cache_read": 0.04,
           "cache_write": 0
         },
         "tool_call": true,
@@ -102988,6 +103277,34 @@
           ]
         }
       },
+      "gpt-6-3-astra": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 7.78,
+          "output": 38.89,
+          "cache_read": 0.3889,
+          "cache_write": 7.78
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gpt-6-astra": {
         "id": "gpt-6-astra",
         "name": "GPT-6 Astra",
@@ -103209,26 +103526,6 @@
         "modalities": {
           "input": [
             "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "gpt-transcribe": {
-        "id": "gpt-transcribe",
-        "name": "GPT-Transcribe",
-        "limit": {
-          "context": 0,
-          "output": 0
-        },
-        "type": "transcription",
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text",
-            "audio"
           ],
           "output": [
             "text"
@@ -104150,25 +104447,6 @@
       "step-3-7-flash:free": {
         "id": "step-3-7-flash:free",
         "name": "step-3-7-flash:free"
-      },
-      "whisper-1": {
-        "id": "whisper-1",
-        "name": "Whisper",
-        "limit": {
-          "context": 0,
-          "output": 0
-        },
-        "type": "transcription",
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "audio"
-          ],
-          "output": [
-            "text"
-          ]
-        }
       },
       "whisper-large-v3-turbo": {
         "id": "whisper-large-v3-turbo",
@@ -105757,8 +106035,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.77585,
-          "output": 1.5793,
+          "input": 0.89,
+          "output": 1.5069,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -105800,12 +106078,12 @@
         "name": "DeepSeek V4.1 Flash",
         "limit": {
           "context": 1048576,
-          "output": 393216
+          "output": 384000
         },
         "cost": {
-          "input": 0.12,
+          "input": 0.05,
           "output": 0.48,
-          "cache_read": 0.0024
+          "cache_read": 0.018
         },
         "tool_call": true,
         "reasoning": true,
@@ -105824,7 +106102,7 @@
         "name": "DeepSeek V4.1 Flash 1017",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "cost": {
           "input": 0.3,
@@ -107031,30 +107309,6 @@
           ]
         }
       },
-      "google/gemma-4-31b-it:free": {
-        "id": "google/gemma-4-31b-it:free",
-        "name": "Google: Gemma 4 31B (free)",
-        "limit": {
-          "context": 262144,
-          "output": 32768
-        },
-        "cost": {
-          "input": 0,
-          "output": 0
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "image",
-            "text",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "google/gemma-4-31b-it:tee": {
         "id": "google/gemma-4-31b-it:tee",
         "name": "Google: Gemma 4 31B (TEE)",
@@ -107681,28 +107935,6 @@
           ]
         }
       },
-      "liquid/lfm-3-1.7b:free": {
-        "id": "liquid/lfm-3-1.7b:free",
-        "name": "LiquidAI: LFM3-1.7B (free)",
-        "limit": {
-          "context": 262144,
-          "output": 8192
-        },
-        "cost": {
-          "input": 0,
-          "output": 0
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "meituan/longcat-2.5": {
         "id": "meituan/longcat-2.5",
         "name": "LongCat 2.5",
@@ -107871,8 +108103,8 @@
           "output": 16384
         },
         "cost": {
-          "input": 0.144,
-          "output": 0.144
+          "input": 0.18,
+          "output": 0.18
         },
         "tool_call": false,
         "reasoning": false,
@@ -108298,9 +108530,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cache_read": 0.02
+          "input": 0.1875,
+          "output": 0.75,
+          "cache_read": 0.01875
         },
         "tool_call": true,
         "reasoning": true,
@@ -108868,9 +109100,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.95,
-          "output": 4,
-          "cache_read": 0.16
+          "input": 0.65,
+          "output": 3.41,
+          "cache_read": 0.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -109248,13 +109480,13 @@
         "id": "nvidia/nemotron-3.5-lightning",
         "name": "Nemotron 3.5 Lightning 30B A3B",
         "limit": {
-          "context": 262144,
+          "context": 1048576,
           "output": 262144
         },
         "cost": {
-          "input": 0.025,
-          "output": 0.1,
-          "cache_read": 0.005
+          "input": 0.02,
+          "output": 0.096,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -109297,9 +109529,9 @@
           "output": 8192
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cache_read": 0.08
+          "input": 0.06,
+          "output": 0.35,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -109767,61 +109999,6 @@
           ]
         }
       },
-      "openai/gpt-5-fast": {
-        "id": "openai/gpt-5-fast",
-        "name": "OpenAI: GPT-5 (Fast)",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 2.5,
-          "output": 20,
-          "reasoning": 0,
-          "cache_read": 0.25,
-          "cache_write": 0
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/gpt-5-image": {
-        "id": "openai/gpt-5-image",
-        "name": "GPT-5 Image",
-        "limit": {
-          "context": 400000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 10,
-          "output": 10,
-          "cache_read": 1.25
-        },
-        "type": "image",
-        "tool_call": false,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "image",
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "image",
-            "text"
-          ]
-        }
-      },
       "openai/gpt-5-mini": {
         "id": "openai/gpt-5-mini",
         "name": "GPT-5 Mini",
@@ -109833,35 +110010,7 @@
         "cost": {
           "input": 0.25,
           "output": 2,
-          "cache_read": 0.025
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/gpt-5-mini-fast": {
-        "id": "openai/gpt-5-mini-fast",
-        "name": "OpenAI: GPT-5 mini (Fast)",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.45,
-          "output": 3.6,
-          "reasoning": 0,
-          "cache_read": 0.045,
-          "cache_write": 0
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -109887,7 +110036,7 @@
         "cost": {
           "input": 0.05,
           "output": 0.4,
-          "cache_read": 0.005
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -109895,31 +110044,6 @@
           "input": [
             "text",
             "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/gpt-5-pro": {
-        "id": "openai/gpt-5-pro",
-        "name": "GPT-5 Pro",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 15,
-          "output": 120
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "image",
-            "text",
             "pdf"
           ],
           "output": [
@@ -111321,6 +111445,62 @@
           ]
         }
       },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "OpenAI: GPT-6.3 Astra (new)",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.3-astra-fast": {
+        "id": "openai/gpt-6.3-astra-fast",
+        "name": "OpenAI: GPT-6.3 Astra (Fast) ($$$$)",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 16,
+          "output": 80,
+          "reasoning": 0,
+          "cache_read": 0.8,
+          "cache_write": 20
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "openai/gpt-audio": {
         "id": "openai/gpt-audio",
         "name": "GPT-Audio",
@@ -111429,9 +111609,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.018,
-          "output": 0.09,
-          "cache_read": 0.009
+          "input": 0.017,
+          "output": 0.085,
+          "cache_read": 0.0085
         },
         "tool_call": true,
         "reasoning": true,
@@ -111516,58 +111696,6 @@
           ]
         }
       },
-      "openai/o3": {
-        "id": "openai/o3",
-        "name": "o3",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 2,
-          "output": 8,
-          "cache_read": 0.5
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/o3-fast": {
-        "id": "openai/o3-fast",
-        "name": "OpenAI: o3 (Fast)",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 3.5,
-          "output": 14,
-          "reasoning": 0,
-          "cache_read": 0.875,
-          "cache_write": 0
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "openai/o3-mini": {
         "id": "openai/o3-mini",
         "name": "OpenAI: o3-mini",
@@ -111588,30 +111716,6 @@
           "input": [
             "text",
             "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/o3-pro": {
-        "id": "openai/o3-pro",
-        "name": "o3-pro",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 20,
-          "output": 80
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "pdf",
-            "image"
           ],
           "output": [
             "text"
@@ -111774,8 +111878,8 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.25,
-          "output": 1,
+          "input": 0.07,
+          "output": 0.5,
           "reasoning": 0,
           "cache_read": 0.03
         },
@@ -111945,6 +112049,54 @@
           "output": 8
         },
         "tool_call": false,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "prism-ml/ternary-bonsai-2-27b": {
+        "id": "prism-ml/ternary-bonsai-2-27b",
+        "name": "PrismML: Ternary Bonsai 2 27B",
+        "limit": {
+          "context": 262144,
+          "output": 32768
+        },
+        "cost": {
+          "input": 0.075,
+          "output": 0.5,
+          "cache_read": 0.0375
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "prism-ml/ternary-bonsai-2-9b": {
+        "id": "prism-ml/ternary-bonsai-2-9b",
+        "name": "PrismML: Ternary Bonsai 2 9B",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.08,
+          "output": 0.13,
+          "cache_read": 0.04
+        },
+        "tool_call": true,
         "reasoning": true,
         "modalities": {
           "input": [
@@ -112479,9 +112631,9 @@
           "output": 81920
         },
         "cost": {
-          "input": 0.112,
-          "output": 0.8,
-          "cache_read": 0.04
+          "input": 0.065,
+          "output": 0.75,
+          "cache_read": 0.0325
         },
         "tool_call": true,
         "reasoning": true,
@@ -112732,9 +112884,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.056,
-          "output": 0.42,
-          "cache_read": 0.05
+          "input": 0.045,
+          "output": 0.335,
+          "cache_read": 0.04
         },
         "tool_call": true,
         "reasoning": true,
@@ -112904,12 +113056,12 @@
         "name": "Qwen3.8 27B",
         "limit": {
           "context": 262144,
-          "output": 131072
+          "output": 65536
         },
         "cost": {
-          "input": 0.034,
-          "output": 1.25,
-          "cache_read": 0.01632
+          "input": 0.035,
+          "output": 1.5,
+          "cache_read": 0.0175
         },
         "tool_call": true,
         "reasoning": true,
@@ -112932,7 +113084,7 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.034,
+          "input": 0.06,
           "output": 1.25,
           "cache_read": 0.01632
         },
@@ -113087,9 +113239,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.03,
-          "output": 0.18,
-          "cache_read": 0.0015
+          "input": 0.024,
+          "output": 0.144,
+          "cache_read": 0.0012
         },
         "tool_call": true,
         "reasoning": true,
@@ -114001,8 +114153,8 @@
         "id": "thinkingmachines/inkling",
         "name": "Inkling",
         "limit": {
-          "context": 524288,
-          "output": 524288
+          "context": 1048576,
+          "output": 262144
         },
         "cost": {
           "input": 1.2,
@@ -115576,7 +115728,8 @@
           "input": [
             "pdf",
             "image",
-            "text"
+            "text",
+            "audio"
           ],
           "output": [
             "text"
@@ -122369,6 +122522,34 @@
             "text",
             "image",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
           ],
           "output": [
             "text"
@@ -129689,6 +129870,54 @@
           ]
         }
       },
+      "corvex-ai/deepseek-v4.1-flash-1017": {
+        "id": "corvex-ai/deepseek-v4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017 (corvex-ai)",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.1425,
+          "output": 0.57,
+          "cache_read": 0.00285
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "corvex-ai/deepseek-v4.1-flash-latest": {
+        "id": "corvex-ai/deepseek-v4.1-flash-latest",
+        "name": "DeepSeek V4.1 Flash Latest (corvex-ai)",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.1425,
+          "output": 0.57,
+          "cache_read": 0.00285
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepinfra/deepseek-v3.2": {
         "id": "deepinfra/deepseek-v3.2",
         "name": "DeepSeek V3.2 (DeepInfra)",
@@ -132831,6 +133060,32 @@
           ]
         }
       },
+      "mistral/glm-5.4": {
+        "id": "mistral/glm-5.4",
+        "name": "GLM-5.4 (Mistral AI)",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.14
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "mistral/ministral-14b-2512": {
         "id": "mistral/ministral-14b-2512",
         "name": "Ministral 14B (Mistral AI)",
@@ -134759,6 +135014,34 @@
             "text",
             "image",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra (OpenAI)",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
           ],
           "output": [
             "text"
@@ -145477,6 +145760,33 @@
           ]
         }
       },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "openai/gpt-audio": {
         "id": "openai/gpt-audio",
         "name": "GPT Audio",
@@ -154379,9 +154689,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.25,
-          "output": 2,
-          "cache_read": 0.025
+          "input": 0.249,
+          "output": 2.43,
+          "cache_read": 0.09462
         },
         "tool_call": true,
         "reasoning": true,
@@ -154454,9 +154764,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.039,
-          "output": 1.25,
-          "cache_read": 0.0039
+          "input": 0.06,
+          "output": 1.5,
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -158725,9 +159035,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.07,
-          "output": 0.24,
-          "cache_read": 0.046
+          "input": 0.0675,
+          "output": 0.2025,
+          "cache_read": 0.03375
         },
         "tool_call": true,
         "reasoning": true,
@@ -160422,30 +160732,6 @@
           ]
         }
       },
-      "minimax/minimax-m2": {
-        "id": "minimax/minimax-m2",
-        "name": "MiniMax M2",
-        "limit": {
-          "context": 200000,
-          "input": 200000,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.17,
-          "output": 1.53,
-          "cache_read": 0.085
-        },
-        "tool_call": false,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "minimax/minimax-m2.1": {
         "id": "minimax/minimax-m2.1",
         "name": "MiniMax M2.1",
@@ -160837,30 +161123,6 @@
           ]
         }
       },
-      "mistralai/mistral-large": {
-        "id": "mistralai/mistral-large",
-        "name": "Mistral Large 2411",
-        "limit": {
-          "context": 128000,
-          "input": 128000,
-          "output": 102400
-        },
-        "cost": {
-          "input": 2.006,
-          "output": 6.001,
-          "cache_read": 0.2
-        },
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "mistralai/mistral-large-4": {
         "id": "mistralai/mistral-large-4",
         "name": "Mistral Large 4",
@@ -160876,31 +161138,6 @@
         },
         "tool_call": true,
         "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "mistralai/mistral-medium-3": {
-        "id": "mistralai/mistral-medium-3",
-        "name": "Mistral Medium 3",
-        "limit": {
-          "context": 131072,
-          "input": 131072,
-          "output": 32768
-        },
-        "cost": {
-          "input": 0.44,
-          "output": 2.2,
-          "cache_read": 0.044
-        },
-        "tool_call": false,
-        "reasoning": false,
         "modalities": {
           "input": [
             "text",
@@ -160973,30 +161210,6 @@
           "input": 0.1003,
           "output": 0.1207,
           "cache_read": 0.05015
-        },
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "mistralai/mistral-saba": {
-        "id": "mistralai/mistral-saba",
-        "name": "Mistral Saba",
-        "limit": {
-          "context": 32768,
-          "input": 32768,
-          "output": 26214
-        },
-        "cost": {
-          "input": 0.1989,
-          "output": 0.595,
-          "cache_read": 0.09945
         },
         "tool_call": false,
         "reasoning": false,
@@ -161131,30 +161344,6 @@
           ]
         }
       },
-      "mistralai/mixtral-8x22b-instruct-v0.1": {
-        "id": "mistralai/mixtral-8x22b-instruct-v0.1",
-        "name": "Mixtral 8x22B",
-        "limit": {
-          "context": 65536,
-          "input": 65536,
-          "output": 52428
-        },
-        "cost": {
-          "input": 2,
-          "output": 6,
-          "cache_read": 0.2
-        },
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "mlabonne/NeuralDaredevil-8B-abliterated": {
         "id": "mlabonne/NeuralDaredevil-8B-abliterated",
         "name": "Neural Daredevil 8B abliterated",
@@ -161173,56 +161362,6 @@
         "modalities": {
           "input": [
             "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "moondream/moondream3-preview": {
-        "id": "moondream/moondream3-preview",
-        "name": "Moondream 3 Preview",
-        "limit": {
-          "context": 32000,
-          "input": 32000,
-          "output": 4096
-        },
-        "cost": {
-          "input": 0.3,
-          "output": 2.5,
-          "cache_read": 0.15
-        },
-        "tool_call": false,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "moondream/moondream3.1-9b-a2b": {
-        "id": "moondream/moondream3.1-9b-a2b",
-        "name": "Moondream 3.1 9B A2B",
-        "limit": {
-          "context": 32000,
-          "input": 32000,
-          "output": 4096
-        },
-        "cost": {
-          "input": 0.3,
-          "output": 2.5,
-          "cache_read": 0.15
-        },
-        "tool_call": false,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
           ],
           "output": [
             "text"
@@ -161646,31 +161785,6 @@
         "modalities": {
           "input": [
             "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "nex-agi/nex-n2.6": {
-        "id": "nex-agi/nex-n2.6",
-        "name": "Nex N2.6",
-        "limit": {
-          "context": 262144,
-          "input": 262144,
-          "output": 262144
-        },
-        "cost": {
-          "input": 0.15,
-          "output": 0.5,
-          "cache_read": 0.03
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
           ],
           "output": [
             "text"
@@ -162119,32 +162233,6 @@
           ]
         }
       },
-      "openai/gpt-5": {
-        "id": "openai/gpt-5",
-        "name": "GPT 5",
-        "limit": {
-          "context": 400000,
-          "input": 400000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 1.25,
-          "output": 10,
-          "cache_read": 0.125
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "openai/gpt-5-mini": {
         "id": "openai/gpt-5-mini",
         "name": "GPT 5 Mini",
@@ -162165,57 +162253,6 @@
             "text",
             "image",
             "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/gpt-5-nano": {
-        "id": "openai/gpt-5-nano",
-        "name": "GPT 5 Nano",
-        "limit": {
-          "context": 400000,
-          "input": 400000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.05,
-          "output": 0.4,
-          "cache_read": 0.005
-        },
-        "tool_call": false,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/gpt-5-pro": {
-        "id": "openai/gpt-5-pro",
-        "name": "GPT 5 Pro",
-        "limit": {
-          "context": 400000,
-          "input": 400000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 15,
-          "output": 120,
-          "cache_read": 1.5
-        },
-        "tool_call": false,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
           ],
           "output": [
             "text"
@@ -163068,6 +163105,33 @@
           ]
         }
       },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT 6.3 Astra",
+        "limit": {
+          "context": 922000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "openai/gpt-astra-latest": {
         "id": "openai/gpt-astra-latest",
         "name": "GPT Astra Latest",
@@ -163313,30 +163377,6 @@
           "input": 15,
           "output": 60,
           "cache_read": 7.5
-        },
-        "tool_call": false,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/o3": {
-        "id": "openai/o3",
-        "name": "OpenAI o3",
-        "limit": {
-          "context": 200000,
-          "input": 200000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 2,
-          "output": 8,
-          "cache_read": 0.5
         },
         "tool_call": false,
         "reasoning": true,
@@ -164322,30 +164362,6 @@
           "input": 0.09495,
           "output": 0.58025,
           "cache_read": 0.047475
-        },
-        "tool_call": true,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "qwen/qwen3-235b-a22b-thinking-2507": {
-        "id": "qwen/qwen3-235b-a22b-thinking-2507",
-        "name": "Qwen 3 235b A22B 2507 Thinking",
-        "limit": {
-          "context": 131072,
-          "input": 131072,
-          "output": 81920
-        },
-        "cost": {
-          "input": 0.3,
-          "output": 0.5,
-          "cache_read": 0.15
         },
         "tool_call": true,
         "reasoning": false,
@@ -170402,6 +170418,31 @@
           "input": 2,
           "output": 10,
           "cache_read": 0.1
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4
         },
         "tool_call": true,
         "reasoning": true,
@@ -177000,6 +177041,29 @@
             "text"
           ]
         }
+      },
+      "oathbreaker-qwen4-35b-a3b": {
+        "id": "oathbreaker-qwen4-35b-a3b",
+        "name": "Oathbreaker Qwen4 35B-A3B Abliterated",
+        "limit": {
+          "context": 65536,
+          "output": 24576
+        },
+        "cost": {
+          "input": 0.16,
+          "output": 0.48,
+          "cache_read": 0.02
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -177062,10 +177126,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 2.34,
-          "output": 11.7,
-          "cache_read": 0.117,
-          "cache_write": 2.925
+          "input": 2.6,
+          "output": 13,
+          "cache_read": 0.13,
+          "cache_write": 3.25
         },
         "tool_call": true,
         "reasoning": true,
@@ -177133,9 +177197,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.8775,
-          "output": 4.3875,
-          "cache_read": 0.08775
+          "input": 0.975,
+          "output": 4.875,
+          "cache_read": 0.0975
         },
         "tool_call": true,
         "reasoning": true,
@@ -177160,8 +177224,8 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.117,
-          "output": 0.3744
+          "input": 0.767,
+          "output": 1.027
         },
         "tool_call": true,
         "reasoning": false,
@@ -177184,7 +177248,7 @@
         "cost": {
           "input": 0.1755,
           "output": 0.702,
-          "cache_read": 0.026
+          "cache_read": 0.052
         },
         "tool_call": true,
         "reasoning": true,
@@ -177230,9 +177294,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 5.85,
-          "output": 35.1,
-          "cache_read": 0.585
+          "input": 6.5,
+          "output": 39,
+          "cache_read": 0.65
         },
         "tool_call": true,
         "reasoning": true,
@@ -177282,8 +177346,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.351,
-          "output": 1.17
+          "input": 0.39,
+          "output": 1.3
         },
         "tool_call": true,
         "reasoning": false,
@@ -177304,9 +177368,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.1755,
-          "output": 0.819,
-          "cache_read": 0.0468
+          "input": 0.26,
+          "output": 1.95,
+          "cache_read": 0.0572
         },
         "tool_call": true,
         "reasoning": true,
@@ -177329,9 +177393,9 @@
           "output": 500000
         },
         "cost": {
-          "input": 2.34,
-          "output": 7.02,
-          "cache_read": 0.585
+          "input": 2.6,
+          "output": 7.8,
+          "cache_read": 0.65
         },
         "tool_call": true,
         "reasoning": true,
@@ -178910,7 +178974,7 @@
         },
         "cost": {
           "input": 2,
-          "output": 11,
+          "output": 10,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -179482,6 +179546,33 @@
           "output": 8.5,
           "cache_read": 0.085,
           "cache_write": 2.125
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8.4,
+          "output": 42,
+          "cache_read": 0.42,
+          "cache_write": 10.5
         },
         "tool_call": true,
         "reasoning": true,
@@ -181500,109 +181591,6 @@
           ]
         }
       },
-      "gpt-5": {
-        "id": "gpt-5",
-        "name": "GPT-5",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 1.25,
-          "output": 10,
-          "cache_read": 0.125
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "gpt-5-mini": {
-        "id": "gpt-5-mini",
-        "name": "GPT-5 Mini",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.25,
-          "output": 2,
-          "cache_read": 0.025
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "gpt-5-nano": {
-        "id": "gpt-5-nano",
-        "name": "GPT-5 Nano",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.05,
-          "output": 0.4,
-          "cache_read": 0.005
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "gpt-5-pro": {
-        "id": "gpt-5-pro",
-        "name": "GPT-5 Pro",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 272000
-        },
-        "cost": {
-          "input": 15,
-          "output": 120
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "gpt-5.1": {
         "id": "gpt-5.1",
         "name": "GPT-5.1",
@@ -182045,6 +182033,33 @@
           ]
         }
       },
+      "gpt-6-luna-healthcare": {
+        "id": "gpt-6-luna-healthcare",
+        "name": "GPT-6 Luna Healthcare",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.5,
+          "cache_read": 0.01,
+          "cache_write": 0.125
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gpt-6-sol": {
         "id": "gpt-6-sol",
         "name": "GPT-6 Sol",
@@ -182128,6 +182143,33 @@
       "gpt-6.1-terra": {
         "id": "gpt-6.1-terra",
         "name": "GPT-6.1 Terra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 1,
+          "output": 5,
+          "cache_read": 0.05,
+          "cache_write": 1.25
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-terra-healthcare": {
+        "id": "gpt-6.1-terra-healthcare",
+        "name": "GPT-6.1 Terra Healthcare",
         "limit": {
           "context": 1050000,
           "input": 922000,
@@ -182260,6 +182302,63 @@
           ]
         }
       },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "input_audio": 8
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.3-astra-healthcare": {
+        "id": "gpt-6.3-astra-healthcare",
+        "name": "GPT-6.3 Astra Healthcare",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gpt-daybreak-blue-latest": {
         "id": "gpt-daybreak-blue-latest",
         "name": "Daybreak Blue",
@@ -182334,56 +182433,6 @@
           ],
           "output": [
             "image"
-          ]
-        }
-      },
-      "o3": {
-        "id": "o3",
-        "name": "o3",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 2,
-          "output": 8,
-          "cache_read": 0.5
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "o3-pro": {
-        "id": "o3-pro",
-        "name": "o3-pro",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 20,
-          "output": 80
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
           ]
         }
       },
@@ -184614,6 +184663,35 @@
           ]
         }
       },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "input_audio": 8
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "grok-4.5": {
         "id": "grok-4.5",
         "name": "Grok 4.5",
@@ -186270,6 +186348,7 @@
           "output": 0,
           "cache_read": 0
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -189266,6 +189345,30 @@
           ]
         }
       },
+      "cloudflare/clef-2": {
+        "id": "cloudflare/clef-2",
+        "name": "Clef 2",
+        "limit": {
+          "context": 65536,
+          "output": 0
+        },
+        "cost": {
+          "input": 0.24,
+          "output": 0
+        },
+        "type": "decision",
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "cloudflare/clef-flash": {
         "id": "cloudflare/clef-flash",
         "name": "Clef Flash",
@@ -189685,8 +189788,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.77585,
-          "output": 1.5793,
+          "input": 0.89,
+          "output": 1.5069,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -189728,12 +189831,12 @@
         "name": "DeepSeek V4.1 Flash",
         "limit": {
           "context": 1048576,
-          "output": 393216
+          "output": 384000
         },
         "cost": {
-          "input": 0.12,
+          "input": 0.05,
           "output": 0.48,
-          "cache_read": 0.0024
+          "cache_read": 0.018
         },
         "tool_call": true,
         "reasoning": true,
@@ -189752,12 +189855,12 @@
         "name": "DeepSeek V4.1 Flash 1017",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "cost": {
-          "input": 0.045,
-          "output": 0.25,
-          "cache_read": 0.0025
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
         },
         "tool_call": true,
         "reasoning": true,
@@ -190712,9 +190815,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.09,
-          "output": 0.27,
-          "cache_read": 0.045
+          "input": 0.0675,
+          "output": 0.2025,
+          "cache_read": 0.03375
         },
         "tool_call": true,
         "reasoning": true,
@@ -191096,7 +191199,7 @@
         "id": "inclusionai/ling-3.2-flash",
         "name": "Ling 3.2 Flash",
         "limit": {
-          "context": 1048576,
+          "context": 262144,
           "output": 32768
         },
         "cost": {
@@ -191128,6 +191231,7 @@
           "output": 0.36,
           "cache_read": 0.024
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -191269,31 +191373,6 @@
           "output": 0
         },
         "type": "decision",
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "liquid/d1.2-ultra": {
-        "id": "liquid/d1.2-ultra",
-        "name": "d1.2-ultra",
-        "limit": {
-          "context": 65536,
-          "output": 0
-        },
-        "cost": {
-          "input": 0.042,
-          "output": 0
-        },
-        "type": "decision",
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -192375,9 +192454,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.95,
-          "output": 4,
-          "cache_read": 0.16
+          "input": 0.65,
+          "output": 3.41,
+          "cache_read": 0.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -192570,6 +192649,7 @@
           "cache_read": 0.06
         },
         "type": "decision",
+        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -192595,6 +192675,7 @@
           "cache_read": 0.06
         },
         "type": "decision",
+        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -192801,9 +192882,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.025,
-          "output": 0.1,
-          "cache_read": 0.005
+          "input": 0.05,
+          "output": 0.16,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -193139,34 +193220,6 @@
           ]
         }
       },
-      "openai/gpt-5-image": {
-        "id": "openai/gpt-5-image",
-        "name": "GPT-5 Image",
-        "limit": {
-          "context": 400000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 10,
-          "output": 10,
-          "cache_read": 1.25
-        },
-        "type": "image",
-        "status": "deprecated",
-        "tool_call": false,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "image",
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "image",
-            "text"
-          ]
-        }
-      },
       "openai/gpt-5-mini": {
         "id": "openai/gpt-5-mini",
         "name": "GPT-5 Mini",
@@ -193178,7 +193231,7 @@
         "cost": {
           "input": 0.25,
           "output": 2,
-          "cache_read": 0.025
+          "cache_read": 0.03
         },
         "status": "deprecated",
         "tool_call": true,
@@ -193205,7 +193258,7 @@
         "cost": {
           "input": 0.05,
           "output": 0.4,
-          "cache_read": 0.005
+          "cache_read": 0.01
         },
         "status": "deprecated",
         "tool_call": true,
@@ -193214,32 +193267,6 @@
           "input": [
             "text",
             "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/gpt-5-pro": {
-        "id": "openai/gpt-5-pro",
-        "name": "GPT-5 Pro",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 15,
-          "output": 120
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "image",
-            "text",
             "pdf"
           ],
           "output": [
@@ -194197,6 +194224,34 @@
           ]
         }
       },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "openai/gpt-audio": {
         "id": "openai/gpt-audio",
         "name": "GPT-Audio",
@@ -194306,9 +194361,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.018,
-          "output": 0.09,
-          "cache_read": 0.009
+          "input": 0.03,
+          "output": 0.13,
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -194338,57 +194393,6 @@
         "modalities": {
           "input": [
             "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/o3": {
-        "id": "openai/o3",
-        "name": "o3",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 2,
-          "output": 8,
-          "cache_read": 0.5
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/o3-pro": {
-        "id": "openai/o3-pro",
-        "name": "o3-pro",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 20,
-          "output": 80
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "pdf",
-            "image"
           ],
           "output": [
             "text"
@@ -194774,6 +194778,54 @@
           "output": 8
         },
         "tool_call": false,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "prism-ml/ternary-bonsai-2-27b": {
+        "id": "prism-ml/ternary-bonsai-2-27b",
+        "name": "Ternary Bonsai 2 27B",
+        "limit": {
+          "context": 262144,
+          "output": 32768
+        },
+        "cost": {
+          "input": 0.075,
+          "output": 0.5,
+          "cache_read": 0.0375
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "prism-ml/ternary-bonsai-2-9b": {
+        "id": "prism-ml/ternary-bonsai-2-9b",
+        "name": "Ternary Bonsai 2 9B",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.08,
+          "output": 0.13,
+          "cache_read": 0.04
+        },
+        "tool_call": true,
         "reasoning": true,
         "modalities": {
           "input": [
@@ -195453,9 +195505,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.9,
-          "cache_read": 0.108
+          "input": 0.116,
+          "output": 0.869,
+          "cache_read": 0.104
         },
         "tool_call": true,
         "reasoning": true,
@@ -195652,7 +195704,7 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.034,
+          "input": 0.06,
           "output": 1.25,
           "cache_read": 0.01632
         },
@@ -195677,10 +195729,10 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.113,
-          "output": 0.382,
-          "cache_read": 0.014,
-          "cache_write": 0.177
+          "input": 0.15,
+          "output": 0.47,
+          "cache_read": 0.016,
+          "cache_write": 0.2
         },
         "tool_call": true,
         "reasoning": true,
@@ -195705,7 +195757,8 @@
         "cost": {
           "input": 2,
           "output": 6,
-          "cache_read": 0.25
+          "cache_read": 0.25,
+          "cache_write": 2.5
         },
         "tool_call": true,
         "reasoning": true,
@@ -195779,9 +195832,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.06,
-          "output": 0.36,
-          "cache_read": 0.003
+          "input": 0.024,
+          "output": 0.144,
+          "cache_read": 0.0012
         },
         "tool_call": true,
         "reasoning": true,
@@ -196580,12 +196633,12 @@
         "name": "Inkling",
         "limit": {
           "context": 1048576,
-          "output": 524288
+          "output": 262144
         },
         "cost": {
-          "input": 1.25,
-          "output": 5.0625,
-          "cache_read": 0.2125
+          "input": 1.2,
+          "output": 5,
+          "cache_read": 0.27
         },
         "tool_call": true,
         "reasoning": true,
@@ -196656,8 +196709,8 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.5,
+          "input": 0.3,
+          "output": 1,
           "cache_read": 0.03
         },
         "tool_call": true,
@@ -197495,8 +197548,8 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.105,
-          "output": 0.34,
+          "input": 0.074,
+          "output": 0.24,
           "cache_read": 0.02
         },
         "tool_call": true,
@@ -198125,7 +198178,8 @@
           "input": [
             "pdf",
             "image",
-            "text"
+            "text",
+            "audio"
           ],
           "output": [
             "text"
@@ -205384,8 +205438,6 @@
           "input": [
             "text",
             "image",
-            "video",
-            "audio",
             "pdf"
           ],
           "output": [
@@ -205411,8 +205463,6 @@
           "input": [
             "text",
             "image",
-            "video",
-            "audio",
             "pdf"
           ],
           "output": [
@@ -219954,6 +220004,34 @@
           ]
         }
       },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "grok-4.2-beta": {
         "id": "grok-4.2-beta",
         "name": "Grok 4.20 (Reasoning)",
@@ -225485,10 +225563,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 7.725,
-          "output": 38.625,
-          "cache_read": 0.7725,
-          "cache_write": 9.65625
+          "input": 8.755,
+          "output": 43.775,
+          "cache_read": 0.8755,
+          "cache_write": 10.94375
         },
         "tool_call": true,
         "reasoning": true,
@@ -225511,10 +225589,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 7.725,
-          "output": 38.625,
-          "cache_read": 0.193125,
-          "cache_write": 9.65625
+          "input": 8.755,
+          "output": 43.775,
+          "cache_read": 0.218875,
+          "cache_write": 10.94375
         },
         "tool_call": true,
         "reasoning": true,
@@ -225537,10 +225615,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 6.18,
-          "output": 30.9,
-          "cache_read": 0.1545,
-          "cache_write": 7.725
+          "input": 7.004,
+          "output": 35.02,
+          "cache_read": 0.1751,
+          "cache_write": 8.755
         },
         "tool_call": true,
         "reasoning": true,
@@ -225563,10 +225641,10 @@
           "output": 64000
         },
         "cost": {
-          "input": 0.7725,
-          "output": 3.8625,
-          "cache_read": 0.07725,
-          "cache_write": 0.965625
+          "input": 0.8755,
+          "output": 4.3775,
+          "cache_read": 0.08755,
+          "cache_write": 1.094375
         },
         "tool_call": true,
         "reasoning": true,
@@ -225589,10 +225667,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.07725,
-          "output": 0.38625,
-          "cache_read": 0.007725,
-          "cache_write": 0.0965625
+          "input": 0.08755,
+          "output": 0.43775,
+          "cache_read": 0.008755,
+          "cache_write": 0.1094375
         },
         "tool_call": true,
         "reasoning": true,
@@ -225615,10 +225693,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 3.8625,
-          "output": 19.3125,
-          "cache_read": 0.38625,
-          "cache_write": 4.828125
+          "input": 4.3775,
+          "output": 21.8875,
+          "cache_read": 0.43775,
+          "cache_write": 5.471875
         },
         "tool_call": true,
         "reasoning": true,
@@ -225641,10 +225719,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 3.8625,
-          "output": 19.3125,
-          "cache_read": 0.38625,
-          "cache_write": 4.828125
+          "input": 4.3775,
+          "output": 21.8875,
+          "cache_read": 0.43775,
+          "cache_write": 5.471875
         },
         "tool_call": true,
         "reasoning": true,
@@ -225667,10 +225745,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 3.8625,
-          "output": 19.3125,
-          "cache_read": 0.38625,
-          "cache_write": 4.828125
+          "input": 4.3775,
+          "output": 21.8875,
+          "cache_read": 0.43775,
+          "cache_write": 5.471875
         },
         "tool_call": true,
         "reasoning": true,
@@ -225693,10 +225771,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 3.09,
-          "output": 15.45,
-          "cache_read": 0.1545,
-          "cache_write": 3.8625
+          "input": 3.502,
+          "output": 17.51,
+          "cache_read": 0.1751,
+          "cache_write": 4.3775
         },
         "tool_call": true,
         "reasoning": true,
@@ -225719,10 +225797,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 2.3175,
-          "output": 11.5875,
-          "cache_read": 0.23175,
-          "cache_write": 2.896875
+          "input": 2.6265,
+          "output": 13.1325,
+          "cache_read": 0.26265,
+          "cache_write": 3.283125
         },
         "tool_call": true,
         "reasoning": true,
@@ -225745,10 +225823,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.545,
-          "output": 7.725,
-          "cache_read": 0.1545,
-          "cache_write": 1.93125
+          "input": 1.751,
+          "output": 8.755,
+          "cache_read": 0.1751,
+          "cache_write": 2.18875
         },
         "tool_call": true,
         "reasoning": true,
@@ -225771,10 +225849,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.545,
-          "output": 7.725,
-          "cache_read": 0.07725,
-          "cache_write": 1.93125
+          "input": 1.751,
+          "output": 8.755,
+          "cache_read": 0.08755,
+          "cache_write": 2.18875
         },
         "tool_call": true,
         "reasoning": true,
@@ -225914,9 +225992,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.9476,
-          "output": 2.8428,
-          "cache_read": 0.028428
+          "input": 0.9785,
+          "output": 2.9355,
+          "cache_read": 0.029355
         },
         "tool_call": true,
         "reasoning": true,
@@ -234018,6 +234096,26 @@
           ]
         }
       },
+      "claude-fable-5-2": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "claude-haiku-5-5": {
         "id": "claude-haiku-5-5",
         "name": "Claude Haiku 5.5",
@@ -234115,6 +234213,73 @@
           ]
         }
       },
+      "gemini-3-pro-image": {
+        "id": "gemini-3-pro-image",
+        "name": "Nano Banana Pro",
+        "limit": {
+          "context": 65536,
+          "output": 32768
+        },
+        "type": "image",
+        "tool_call": false,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      },
+      "gemini-3.1-flash-image": {
+        "id": "gemini-3.1-flash-image",
+        "name": "Nano Banana 2",
+        "limit": {
+          "context": 131072,
+          "output": 32768
+        },
+        "type": "image",
+        "tool_call": false,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      },
+      "gemini-3.1-flash-lite-image": {
+        "id": "gemini-3.1-flash-lite-image",
+        "name": "Nano Banana 2 Lite",
+        "limit": {
+          "context": 65536,
+          "output": 4096
+        },
+        "type": "image",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      },
       "gemini-3.8-flash": {
         "id": "gemini-3.8-flash",
         "name": "Gemini 3.8 Flash",
@@ -234159,9 +234324,92 @@
           ]
         }
       },
+      "gemini-4-carbon": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-hydrogen": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.2": {
+        "id": "glm-5.2",
+        "name": "GLM-5.2",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "glm-5.3-flash": {
         "id": "glm-5.3-flash",
         "name": "GLM-5.3-Flash",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.4": {
+        "id": "glm-5.4",
+        "name": "GLM-5.4",
         "limit": {
           "context": 1000000,
           "output": 131072
@@ -234267,9 +234515,91 @@
           ]
         }
       },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "GPT-6.2 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gpt-image-2-c": {
         "id": "gpt-image-2-c",
         "name": "GPT-Image-2",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "type": "image",
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.5-flare-c": {
+        "id": "gpt-image-2.5-flare-c",
+        "name": "GPT Image 2.5 Flare",
+        "limit": {
+          "context": 0,
+          "output": 0
+        },
+        "type": "image",
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.5-sunburst-c": {
+        "id": "gpt-image-2.5-sunburst-c",
+        "name": "GPT Image 2.5 Sunburst",
         "limit": {
           "context": 0,
           "output": 0
@@ -234346,6 +234676,26 @@
           ]
         }
       },
+      "kimi-k3.1-pro": {
+        "id": "kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen3.8-flash": {
         "id": "qwen3.8-flash",
         "name": "Qwen3.8 Flash",
@@ -234372,6 +234722,27 @@
         "limit": {
           "context": 1000000,
           "output": 131072
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-max": {
+        "id": "qwen4-max",
+        "name": "Qwen4 Max",
+        "limit": {
+          "context": 1000000,
+          "output": 262144
         },
         "tool_call": true,
         "reasoning": true,
@@ -237594,25 +237965,6 @@
           ]
         }
       },
-      "deepseek/deepseek-v4-pro": {
-        "id": "deepseek/deepseek-v4-pro",
-        "name": "DeepSeek V4 Pro 0813",
-        "limit": {
-          "context": 1000000,
-          "output": 384000
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "glm-5-2": {
         "id": "glm-5-2",
         "name": "GLM-5.2",
@@ -237834,31 +238186,6 @@
           "input": [
             "text",
             "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "hy4-preview": {
-        "id": "hy4-preview",
-        "name": "Hy4 preview",
-        "limit": {
-          "context": 1048576,
-          "input": 983040,
-          "output": 65536
-        },
-        "cost": {
-          "input": 0.898298,
-          "output": 2.694894,
-          "cache_read": 0.044915
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
           ],
           "output": [
             "text"
@@ -238854,31 +239181,6 @@
           "input": [
             "text",
             "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "hy4-preview": {
-        "id": "hy4-preview",
-        "name": "Hy4 preview",
-        "limit": {
-          "context": 1048576,
-          "input": 983040,
-          "output": 65536
-        },
-        "cost": {
-          "input": 0.834,
-          "output": 2.501,
-          "cache_read": 0.042
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
           ],
           "output": [
             "text"
@@ -241349,6 +241651,52 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "thinkingmachines/Inkling-2-Mini-Base": {
+        "id": "thinkingmachines/Inkling-2-Mini-Base",
+        "name": "Inkling 2 Mini Base",
+        "limit": {
+          "context": 524288,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.5,
+          "cache_read": 0.015
+        },
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "thinkingmachines/Inkling-2-Mini-Base:peft:262144": {
+        "id": "thinkingmachines/Inkling-2-Mini-Base:peft:262144",
+        "name": "Inkling 2 Mini Base",
+        "limit": {
+          "context": 524288,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.5,
+          "cache_read": 0.015
+        },
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -246472,6 +246820,30 @@
           ]
         }
       },
+      "umans-ergo": {
+        "id": "umans-ergo",
+        "name": "Ergo 1.0",
+        "limit": {
+          "context": 1048576,
+          "output": 131071
+        },
+        "cost": {
+          "input": 1,
+          "output": 3,
+          "cache_read": 0.03,
+          "cache_write": 1.25
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "umans-flash": {
         "id": "umans-flash",
         "name": "Umans Flash",
@@ -246711,6 +247083,30 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "umans-ergo": {
+        "id": "umans-ergo",
+        "name": "Ergo 1.0",
+        "limit": {
+          "context": 1048576,
+          "output": 131071
+        },
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0,
+          "cache_write": 0
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -250792,6 +251188,32 @@
           "output": 10,
           "cache_read": 0.1,
           "cache_write": 2.5
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai-gpt-63-astra": {
+        "id": "openai-gpt-63-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
         },
         "tool_call": true,
         "reasoning": true,
@@ -255992,6 +256414,29 @@
           ]
         }
       },
+      "meta/llama-guard-4-12b": {
+        "id": "meta/llama-guard-4-12b",
+        "name": "Llama Guard 4 12B",
+        "limit": {
+          "context": 163840,
+          "output": 163840
+        },
+        "cost": {
+          "input": 0.18,
+          "output": 0.18
+        },
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "meta/muse-ember": {
         "id": "meta/muse-ember",
         "name": "Muse Ember",
@@ -257737,7 +258182,7 @@
         "cost": {
           "input": 1.25,
           "output": 10,
-          "cache_read": 0.125
+          "cache_read": 0.13
         },
         "tool_call": true,
         "reasoning": true,
@@ -257778,32 +258223,6 @@
           ]
         }
       },
-      "openai/gpt-5-fast": {
-        "id": "openai/gpt-5-fast",
-        "name": "GPT-5 (Fast)",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 2.5,
-          "output": 20,
-          "cache_read": 0.25
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "openai/gpt-5-mini": {
         "id": "openai/gpt-5-mini",
         "name": "GPT-5 Mini",
@@ -257815,33 +258234,7 @@
         "cost": {
           "input": 0.25,
           "output": 2,
-          "cache_read": 0.025
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/gpt-5-mini-fast": {
-        "id": "openai/gpt-5-mini-fast",
-        "name": "GPT-5 mini (Fast)",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.45,
-          "output": 3.6,
-          "cache_read": 0.045
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -257867,32 +258260,7 @@
         "cost": {
           "input": 0.05,
           "output": 0.4,
-          "cache_read": 0.005
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/gpt-5-pro": {
-        "id": "openai/gpt-5-pro",
-        "name": "GPT-5 pro",
-        "limit": {
-          "context": 400000,
-          "input": 128000,
-          "output": 272000
-        },
-        "cost": {
-          "input": 15,
-          "output": 120
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -258991,6 +259359,60 @@
           ]
         }
       },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.3-astra-fast": {
+        "id": "openai/gpt-6.3-astra-fast",
+        "name": "GPT-6.3 Astra (Fast)",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 16,
+          "output": 80,
+          "cache_read": 0.8,
+          "cache_write": 20
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "openai/gpt-image-2": {
         "id": "openai/gpt-image-2",
         "name": "GPT Image 2",
@@ -259323,58 +259745,6 @@
           ]
         }
       },
-      "openai/o3": {
-        "id": "openai/o3",
-        "name": "o3",
-        "limit": {
-          "context": 200000,
-          "input": 100000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 2,
-          "output": 8,
-          "cache_read": 0.5
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/o3-fast": {
-        "id": "openai/o3-fast",
-        "name": "o3 (Fast)",
-        "limit": {
-          "context": 200000,
-          "input": 100000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 3.5,
-          "output": 14,
-          "cache_read": 0.875
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "openai/o3-mini": {
         "id": "openai/o3-mini",
         "name": "o3-mini",
@@ -259394,31 +259764,6 @@
         "modalities": {
           "input": [
             "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/o3-pro": {
-        "id": "openai/o3-pro",
-        "name": "o3 Pro",
-        "limit": {
-          "context": 200000,
-          "input": 100000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 20,
-          "output": 80
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
           ],
           "output": [
             "text"
@@ -259618,9 +259963,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.125,
+          "input": 0.07,
           "output": 0.5,
-          "cache_read": 0.015
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -265616,9 +265961,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.07,
-          "output": 0.2,
-          "cache_read": 0.04
+          "input": 0.05,
+          "output": 0.16,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
