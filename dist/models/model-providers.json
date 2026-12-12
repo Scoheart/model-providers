@@ -77026,6 +77026,10 @@
           ]
         }
       },
+      "accounts/fireworks/models/muse-glimmer-30b": {
+        "id": "accounts/fireworks/models/muse-glimmer-30b",
+        "name": "Muse Glimmer 30B"
+      },
       "accounts/fireworks/models/muse-spark-open": {
         "id": "accounts/fireworks/models/muse-spark-open",
         "name": "Muse Spark Open",
