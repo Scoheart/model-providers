@@ -51,7 +51,8 @@ Edit [`data/mcps/servers.json`](https://github.com/Scoheart/ai-registry/edit/mai
 
 - Use `server.name` as the stable namespaced identifier and keep one version of each name in the snapshot. Preserve the publisher's name and version where known. Names starting with `com.scoheart/` identify our curated records, whose `server.version` tracks the descriptor revision. Use the package's actual version in `packages[].version` when known.
 - Use `remotes` for endpoints, transport, variables and header requirements. Use `packages` for installation details such as npm, PyPI and OCI identifiers, arguments and environment requirements.
-- Use the optional `_meta["com.scoheart/catalog"]` extension for existing Gateway IDs, directory classifications, long descriptions and Arca compatibility details. A Gateway `remote` index selects a fixed endpoint. Arca can select a standard `remote` or `package` by index. Preserve existing IDs and installation behavior. Add a fallback recipe only when standard fields cannot preserve it.
+- AI Gateway derives short IDs from `com.scoheart/<id>` and reads transport from `remotes` or `packages`. Keep `repository.source` for the hosting platform, such as `github`.
+- Reserve `_meta["com.scoheart/catalog"]` for details the standard descriptor cannot express. Gateway hints can specify `auth`, a preferred `remote` index among multiple endpoints or a fallback `transport` when no remote or package is available. Long descriptions and Arca installation recipes stay in the extension. Do not add a directory source label.
 - Keep credential values, private endpoints and user settings in the consuming apps. Declare required inputs using placeholders.
 
 The old `mcp-presets.json` and `registry.json` files are retained as frozen snapshots for already released clients.

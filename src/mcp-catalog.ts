@@ -17,9 +17,7 @@ const transport = z.enum(['streamable-http', 'sse', 'stdio', 'embedded']);
 const extension = z.strictObject({
   description: z.string().optional(),
   gateway: z.strictObject({
-    id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/u).max(64),
-    source: z.enum(['arca', 'official']),
-    transport,
+    transport: transport.optional(),
     auth: z.enum(['none', 'bearer', 'oauth', 'custom', 'unknown']).optional(),
     remote: index.optional(),
   }).optional(),
@@ -108,7 +106,6 @@ function validateLegacyHttp(url: string) {
 export function compileMcpCatalog(input: unknown) {
   const { servers } = registryList.parse(input);
   const names = new Set<string>();
-  const gatewayIds = new Set<string>();
   for (const { server, _meta } of servers) {
     if (!validateServer(server)) {
       throw new Error(`Invalid MCP server.json for ${server.name ?? '(unnamed)'}: ${ajv.errorsText(validateServer.errors)}`);
@@ -145,11 +142,12 @@ export function compileMcpCatalog(input: unknown) {
     if (!_meta || !Object.hasOwn(_meta, namespace)) continue;
     const { gateway, arca } = extension.parse(_meta[namespace]);
     if (gateway) {
-      if (gatewayIds.has(gateway.id)) throw new Error(`Duplicate MCP Gateway ID: ${gateway.id}`);
-      gatewayIds.add(gateway.id);
+      if (gateway.transport && (remotes?.length || packages?.length)) {
+        throw new Error(`Use the standard MCP transport for ${name}`);
+      }
       if (gateway.remote !== undefined) {
         const remote = remotes?.[gateway.remote];
-        if (!remote || remote.type !== gateway.transport) throw new Error(`Invalid Gateway remote index for ${name}`);
+        if (!remote) throw new Error(`Invalid Gateway remote index for ${name}`);
         publicLink.parse(remote.url);
       }
     }

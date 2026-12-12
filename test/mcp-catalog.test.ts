@@ -29,9 +29,25 @@ test('rejects invalid server.json entries, duplicates and broken compatibility r
   for (const change of [{ name: 'without-namespace' }, { version: undefined }, { description: 'x'.repeat(101) }]) {
     assert.throws(() => compileMcpCatalog({ servers: [{ server: { ...entry.server, ...change } }] }), /server\.json/u);
   }
-  const gateway = { id: 'example', source: 'arca', transport: 'streamable-http', remote: 1 };
+  const gateway = { remote: 1 };
   assert.throws(() => compileMcpCatalog({ servers: [{ ...entry, _meta: { 'com.scoheart/catalog': { gateway } } }] }),
     /remote index/u);
+});
+
+test('uses Registry names, repository hosting and transport without duplicate Gateway fields', () => {
+  const server = { ...entry.server, repository: { url: 'https://github.com/example/search', source: 'github' } };
+  const compile = (gateway: object) => compileMcpCatalog({ servers: [
+    { server, _meta: { 'com.scoheart/catalog': { gateway } } },
+  ] });
+  const result = compile({ auth: 'oauth' });
+  assert.deepEqual(result.servers[0].server, server);
+  for (const duplicate of [{ source: 'custom' }, { id: 'example' }, { transport: 'sse' }]) {
+    assert.throws(() => compile(duplicate));
+  }
+  assert.doesNotThrow(() => compileMcpCatalog({ servers: [{
+    server: { ...entry.server, remotes: undefined },
+    _meta: { 'com.scoheart/catalog': { gateway: { transport: 'embedded' } } },
+  }] }));
 });
 
 test('public catalog accepts declared templates and rejects private endpoints and literal credentials', () => {
