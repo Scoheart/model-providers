@@ -4068,7 +4068,13 @@
     "icon": "fireworks.png",
     "aliases": [
       "fireworks"
-    ]
+    ],
+    "api": "https://api.fireworks.ai/inference/v1",
+    "models": {
+      "accounts/fireworks/models/muse-glimmer-30b": {
+        "name": "Muse Glimmer 30B"
+      }
+    }
   },
   "fish-audio": {
     "id": "fish-audio",
