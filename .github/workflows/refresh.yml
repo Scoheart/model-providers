@@ -4,9 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - overlay-providers.json
-      - icons/**
-      - data/mcps/**
+      - data/**
       - src/**
       - scripts/**
       - test/**
@@ -18,7 +16,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: model-providers-main
+  group: ai-registry-main
   cancel-in-progress: false
 
 permissions:
@@ -48,7 +46,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3; do
-            git add --all -- dist data/model-providers.json data/model-providers.json.sha256
+            git add --all -- dist
             if git diff --cached --quiet; then
               exit 0
             fi

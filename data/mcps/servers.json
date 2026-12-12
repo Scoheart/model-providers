@@ -4721,10 +4721,7 @@
               "official"
             ],
             "repo": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp",
-            "http": {
-              "type": "http",
-              "url": "https://YOUR_ACCOUNT.snowflakecomputing.com/api/v2/databases/YOUR_DATABASE/schemas/YOUR_SCHEMA/mcp-servers/YOUR_SERVER"
-            }
+            "remote": 0
           }
         }
       }
@@ -4761,10 +4758,7 @@
               "official"
             ],
             "repo": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
-            "http": {
-              "type": "http",
-              "url": "https://YOUR_N8N_HOST/mcp-server/http"
-            }
+            "remote": 0
           }
         }
       }
@@ -6352,10 +6346,7 @@
               "data",
               "official"
             ],
-            "http": {
-              "type": "http",
-              "url": "https://YOUR_DBT_HOST_URL/api/ai/v1/mcp/"
-            }
+            "remote": 0
           }
         }
       }
@@ -7780,10 +7771,7 @@
               "official"
             ],
             "repo": "https://www.metabase.com/docs/latest/ai/mcp",
-            "http": {
-              "type": "http",
-              "url": "https://{your-metabase.example.com}/api/metabase-mcp"
-            }
+            "remote": 0
           }
         }
       }

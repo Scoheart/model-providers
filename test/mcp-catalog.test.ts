@@ -24,7 +24,7 @@ test('publishes one Generic Registry ServerList, including plain server.json rec
   assert.deepEqual(result.servers[0].server.remotes, [remote]);
 });
 
-test('rejects invalid server.json entries, duplicates and broken compatibility references', () => {
+test('rejects invalid server.json entries, duplicates and invalid remote references', () => {
   assert.throws(() => compileMcpCatalog({ servers: [entry, entry] }), /Duplicate MCP server/u);
   for (const change of [{ name: 'without-namespace' }, { version: undefined }, { description: 'x'.repeat(101) }]) {
     assert.throws(() => compileMcpCatalog({ servers: [{ server: { ...entry.server, ...change } }] }), /server\.json/u);
@@ -48,6 +48,15 @@ test('uses Registry names, repository hosting and transport without duplicate Ga
     server: { ...entry.server, remotes: undefined },
     _meta: { 'com.scoheart/catalog': { gateway: { transport: 'embedded' } } },
   }] }));
+});
+
+test('Arca selects a declared remote and cannot duplicate endpoint definitions', () => {
+  const compile = (recipe: object) => compileMcpCatalog({ servers: [{
+    ...entry, _meta: { 'com.scoheart/catalog': { arca: { tags: [], ...recipe } } },
+  }] });
+  assert.doesNotThrow(() => compile({ remote: 0 }));
+  assert.throws(() => compile({ remote: 1 }), /remote index/u);
+  assert.throws(() => compile({ http: { type: 'http', url: remote.url } }));
 });
 
 test('public catalog accepts declared templates and rejects private endpoints and literal credentials', () => {

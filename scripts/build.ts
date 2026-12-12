@@ -1,14 +1,12 @@
 import { createHash } from 'node:crypto';
 import { access, mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promises';
-import { fileURLToPath } from 'node:url';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { lintModelOverlay } from '../src/model-lint.ts';
 import { compilePublicCatalog } from '../src/public-catalog.ts';
 import { writeMcpSnapshots, writeSnapshot } from './snapshots.ts';
+import { iconsDir, overlayPath, root } from './paths.ts';
 
-const root = fileURLToPath(new URL('../', import.meta.url));
-const iconsDir = join(root, 'icons');
 const modelsDev = 'https://models.dev/api.json?type=all';
 const { values: { source, output } } = parseArgs({
   options: { source: { type: 'string' }, output: { type: 'string' } },
@@ -23,7 +21,7 @@ async function readPrimary() {
 
 const [primary, overlayProviders] = await Promise.all([
   readPrimary(),
-  readFile(join(root, 'overlay-providers.json'), 'utf8').then(lintModelOverlay),
+  readFile(join(root, overlayPath), 'utf8').then(lintModelOverlay),
 ]);
 const catalog = compilePublicCatalog(primary, overlayProviders);
 
@@ -37,7 +35,7 @@ for (const [id, provider] of Object.entries(catalog)) {
   }
 }
 if (missingIcons.length > 0) {
-  throw new Error(`Missing icon files under icons/: ${missingIcons.slice(0, 10).join(', ')}`);
+  throw new Error(`Missing icon files under data/models/icons/: ${missingIcons.slice(0, 10).join(', ')}`);
 }
 
 const json = JSON.stringify(catalog, null, 2) + '\n';
@@ -58,7 +56,6 @@ if (!output) {
   const files = await readdir(publishedIcons, { withFileTypes: true });
   await Promise.all(files.filter(file => file.isFile() && !icons.has(file.name))
     .map(file => unlink(join(publishedIcons, file.name))));
-  await writeSnapshot(join(root, 'data', 'model-providers.json'), json);
 }
 const sha = await writeSnapshot(destination, json);
 const models = providers.reduce((count, provider) => count + Object.keys(provider.models).length, 0);

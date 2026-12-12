@@ -12,7 +12,7 @@ const good = {
 };
 
 test('the shipped overlay and exact, case-sensitive model IDs pass lint', () => {
-  assert(Object.keys(lintModelOverlay(readFileSync(new URL('../overlay-providers.json', import.meta.url), 'utf8'))).length > 0);
+  assert(Object.keys(lintModelOverlay(readFileSync(new URL('../data/models/overlay-providers.json', import.meta.url), 'utf8'))).length > 0);
   assert.equal(lintModelOverlay(JSON.stringify(good)).example.models?.['Org/Example Model:free']?.name, 'Example');
 });
 

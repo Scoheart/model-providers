@@ -30,11 +30,6 @@ const extension = z.strictObject({
     remote: index.optional(),
     package: index.optional(),
     latest: z.literal(true).optional(),
-    http: z.strictObject({
-      type: z.enum(['http', 'sse']),
-      url: z.string(),
-      headers: z.record(z.string(), z.string()).optional(),
-    }).optional(),
     stdio: z.strictObject({
       command: z.string().min(1),
       args: z.array(z.string()).optional(),
@@ -95,14 +90,6 @@ function validateHeader({ name, ...input }: NamedInput) {
   validateInput(input, true);
 }
 
-function validateLegacyHttp(url: string) {
-  // The compatibility metadata preserves the original placeholder spellings.
-  const sample = url
-    .replace(/^(https:\/\/)(?:YOUR_[A-Z0-9_]+|\{your-metabase\.example\.com\})(?=[/.])/u, '$1template.example.com')
-    .replaceAll(/\/YOUR_[A-Z0-9_]+(?=\/|$)/gu, '/template');
-  validateEndpoint(sample);
-}
-
 export function compileMcpCatalog(input: unknown) {
   const { servers } = registryList.parse(input);
   const names = new Set<string>();
@@ -152,17 +139,13 @@ export function compileMcpCatalog(input: unknown) {
       }
     }
     if (!arca) continue;
-    const pathCount = [arca.remote, arca.package, arca.http, arca.stdio].filter(value => value !== undefined).length;
+    const pathCount = [arca.remote, arca.package, arca.stdio].filter(value => value !== undefined).length;
     if (pathCount !== 1) throw new Error(`Expected one Arca install method for ${name}`);
     if (arca.remote !== undefined && !remotes?.[arca.remote]) throw new Error(`Invalid Arca remote index for ${name}`);
     if (arca.package !== undefined && packages?.[arca.package]?.transport.type !== 'stdio') {
       throw new Error(`Invalid Arca package index for ${name}`);
     }
     if (arca.latest && arca.package === undefined) throw new Error(`Expected a package for the Arca latest tag: ${name}`);
-    if (arca.http) {
-      validateLegacyHttp(arca.http.url);
-      for (const [name, value] of Object.entries(arca.http.headers ?? {})) validateHeader({ name, value });
-    }
     for (const [name, value] of Object.entries(arca.stdio?.env ?? {})) validateInput({ value }, secretName.test(name));
   }
   return { servers, metadata: { count: servers.length } };

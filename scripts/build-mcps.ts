@@ -1,4 +1,4 @@
-import { fileURLToPath } from 'node:url';
 import { writeMcpSnapshots } from './snapshots.ts';
+import { root } from './paths.ts';
 
-await writeMcpSnapshots(fileURLToPath(new URL('../', import.meta.url)));
+await writeMcpSnapshots(root);
